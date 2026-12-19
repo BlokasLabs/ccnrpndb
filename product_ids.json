@@ -2590,6 +2590,13 @@
       "manufacturer": "Sequential",
       "name": "Prophet-6"
     },
+    "Sequential/Six-Trak": {
+      "active": true,
+      "aliases": [],
+      "id": 461,
+      "manufacturer": "Sequential",
+      "name": "Six-Trak"
+    },
     "Sequential/Take 5": {
       "active": true,
       "aliases": [],
